@@ -29,6 +29,12 @@ import alphaServices from '../assets/alpha/alpha-02-services.jpg';
 import alphaWhatWeDo from '../assets/alpha/alpha-03-what-we-do.jpg';
 import alphaTestimonials from '../assets/alpha/alpha-04-testimonials.jpg';
 import alphaCta from '../assets/alpha/alpha-05-cta.jpg';
+import lussoHero from '../assets/lusso/lusso-01-hero.jpg';
+import lussoStory from '../assets/lusso/lusso-02-story.jpg';
+import lussoSignature from '../assets/lusso/lusso-03-signature.jpg';
+import lussoWhyUs from '../assets/lusso/lusso-04-why-us.jpg';
+import lussoGallery from '../assets/lusso/lusso-05-gallery.jpg';
+import lussoContact from '../assets/lusso/lusso-06-contact.jpg';
 
 const aboutCards = [
   {
@@ -722,6 +728,49 @@ export const portfolioProjects = [
       },
       {
         type: "icon", icon: "trending_up",
+        top: "80%", left: "-95px", animation: "animate-[bounce_4s_infinite]",
+        width: "w-16", height: "h-16", iconClass: "text-5xl text-cyan-400 drop-shadow-[0_0_8px_rgba(0,229,255,0.8)]"
+      }
+    ]
+  },
+  {
+    id: 8,
+    title: "Lusso Café & Pastry — Bakery Website",
+    tag: "WEB / HOSPITALITY",
+    deviceType: "desktop",
+    heading: "LUSSO CAFÉ & PASTRY — BAKERY WEBSITE",
+    description: "A rich, editorial landing page for Lusso Café & Pastry, a patisserie in Addis Ababa — deep burgundy branding, scroll-driven storytelling, an interactive signature-cake showcase, and sections spanning the story, menu, gallery and ordering.",
+    shortDescription: "A warm, editorial landing page for a patisserie and café in Addis Ababa.",
+    mainImage: lussoHero,
+    images: [lussoHero, lussoStory, lussoSignature, lussoWhyUs, lussoGallery, lussoContact],
+    video: "",
+    gallery: [
+      { src: lussoHero, caption: "Homepage — welcome to Lusso Patisserie" },
+      { src: lussoStory, caption: "Our Story — baked rich, finished fresh" },
+      { src: lussoSignature, caption: "Signature — the White Chocolate Coconut" },
+      { src: lussoWhyUs, caption: "Why us — baked with passion, made for you" },
+      { src: lussoGallery, caption: "Celebrations — making life sweeter, one slice at a time" },
+      { src: lussoContact, caption: "Contact — need support? book or order" }
+    ],
+    link: "https://lusso-pastry.netlify.app/",
+    floatingItems: [
+      {
+        type: "icon", icon: "bakery_dining",
+        top: "10%", left: "-95px", animation: "animate-[bounce_4.5s_infinite]",
+        width: "w-16", height: "h-16", iconClass: "text-4xl text-cyan-400 drop-shadow-[0_0_8px_rgba(0,229,255,0.8)]"
+      },
+      {
+        type: "icon", icon: "cake",
+        top: "10%", right: "-95px", animation: "animate-[bounce_5.5s_infinite]",
+        width: "w-20", height: "h-20", iconClass: "text-5xl text-cyan-400 drop-shadow-[0_0_8px_rgba(0,229,255,0.8)]"
+      },
+      {
+        type: "icon", icon: "local_cafe",
+        top: "80%", right: "-95px", animation: "animate-[bounce_6.5s_infinite]",
+        width: "w-14", height: "h-14", iconClass: "text-4xl text-cyan-400 drop-shadow-[0_0_8px_rgba(0,229,255,0.8)]"
+      },
+      {
+        type: "icon", icon: "restaurant",
         top: "80%", left: "-95px", animation: "animate-[bounce_4s_infinite]",
         width: "w-16", height: "h-16", iconClass: "text-5xl text-cyan-400 drop-shadow-[0_0_8px_rgba(0,229,255,0.8)]"
       }
